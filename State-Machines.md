@@ -13,3 +13,6 @@ Eerst wordt de bitbot naar het licht gedraaid door middel van machine GoedDraaie
 #####GoedDraaien
 De bitbot begint met zoeken naar licht. Dit doet de bitbot door eerst een klein stukje naar voren te rijden. Als er meer licht wordt ontvangen, dan weet de bitbot dat hij goed is gedraad. Als het licht minder wordt draait de bitbot 180 graden. Deze actie eindigt als de bitbot naar de lichtplek wijst. 
 
+###Na Botsing
+![machine3](https://raw.githubusercontent.com/SijmenHuizenga/BitBot/master/afbeeldingen/Machine%20-%20Na%20Botsing.png)
+Als er een botsing plaatsvind, dan gaat de robot achteruit, daarna draait hij 90 graden, daarna vooruit en weer 90 graden terug draaien. 
