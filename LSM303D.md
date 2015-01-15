@@ -23,7 +23,7 @@ if(x > 0 && y > 0){
     hoek = 270 + abs(s);
 }
 hoek = add360(hoek, 90);
-``
+````
 Het komt er op neer dat de gradensircel in 4 vlakken is verdeeld. Deze vlakken zijn de combinaties van x en y positief en negatief. Als eerste wordt de inverte tanges gedaan over y gedeeld door x. Daarna wordt door middel van die vier vlakken de uiteindelijke goed berekend.
 
 Het heeft bloed, zweet en tranen gekost om tot deze oplossing te komen, en ik ben erg blij dat het gelukt is. Ook het verschil in grote tussen de pololu library en mijn controller was het zeker waard.
