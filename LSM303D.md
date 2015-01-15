@@ -1,0 +1,1 @@
+hoe heb ik de lsm303d aangepakt
