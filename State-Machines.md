@@ -1,1 +1,4 @@
-State Machines
+De hele bitbot is in state machines gemaakt. Er zijn een aantal state machines te vinden.
+
+Als eerste is er een algemene grote machine die op het niveau van de hele bitbot werkt:
+https://raw.githubusercontent.com/SijmenHuizenga/BitBot/master/afbeeldingen/Machine%20-%20%20BitBot.png
